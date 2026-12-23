@@ -1,12 +1,15 @@
 <!DOCTYPE html>
 <html lang="vi">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Cẩm Đàn Công Quán (锦檀公馆) — Danh Phận Sau Cánh Cửa Khép</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet" />
   <style>
     :root {
       --bg-paper: #F5EFE6;
@@ -31,8 +34,16 @@
       --font-mono: 'JetBrains Mono', ui-monospace, monospace;
     }
 
-    *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       margin: 0;
       background-color: var(--bg-paper);
@@ -56,10 +67,30 @@
         radial-gradient(circle at 86% 24%, rgba(124, 40, 40, 0.05), transparent 40%);
     }
 
-    main, header, footer, nav { position: relative; z-index: 1; }
-    a { color: inherit; text-decoration: none; }
-    button, input, select, textarea { font-family: inherit; }
-    button { cursor: pointer; }
+    main,
+    header,
+    footer,
+    nav {
+      position: relative;
+      z-index: 1;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button,
+    input,
+    select,
+    textarea {
+      font-family: inherit;
+    }
+
+    button {
+      cursor: pointer;
+    }
+
     :focus-visible {
       outline: 2px solid var(--accent-bronze);
       outline-offset: 2px;
@@ -81,6 +112,7 @@
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border-hairline);
     }
+
     .topbar-inner {
       display: flex;
       align-items: center;
@@ -88,11 +120,13 @@
       min-height: 66px;
       gap: 16px;
     }
+
     .brand {
       display: flex;
       align-items: baseline;
       gap: 10px;
     }
+
     .brand-title {
       font-family: var(--font-serif);
       font-size: 24px;
@@ -100,18 +134,21 @@
       letter-spacing: 0.02em;
       color: var(--ink-primary);
     }
+
     .brand-cn {
       font-family: var(--font-serif);
       font-size: 14px;
       color: var(--accent-crimson);
       letter-spacing: 0.14em;
     }
+
     .nav-links {
       display: flex;
       align-items: center;
       gap: 6px;
       flex-wrap: wrap;
     }
+
     .nav-links a {
       padding: 8px 12px;
       border-radius: 999px;
@@ -120,15 +157,18 @@
       color: var(--ink-secondary);
       transition: background 0.2s ease, color 0.2s ease;
     }
+
     .nav-links a:hover {
       background: var(--bg-soft);
       color: var(--ink-primary);
     }
+
     .nav-cta {
       background: var(--ink-primary) !important;
       color: var(--bg-paper) !important;
       padding: 8px 16px !important;
     }
+
     .nav-cta:hover {
       background: var(--accent-crimson) !important;
       color: #fff !important;
@@ -139,12 +179,14 @@
       padding: 72px 0 64px;
       border-bottom: 1px solid var(--border-hairline);
     }
+
     .hero-grid {
       display: grid;
       grid-template-columns: 1.2fr 0.8fr;
       gap: 48px;
       align-items: center;
     }
+
     .eyebrow {
       display: inline-flex;
       align-items: center;
@@ -156,12 +198,14 @@
       color: var(--accent-crimson);
       margin-bottom: 18px;
     }
+
     .eyebrow::before {
       content: "";
       width: 28px;
       height: 1px;
       background: var(--accent-crimson);
     }
+
     h1 {
       font-family: var(--font-serif);
       font-size: clamp(42px, 6vw, 68px);
@@ -170,18 +214,21 @@
       margin: 0 0 18px;
       letter-spacing: -0.01em;
     }
+
     .hero-lead {
       font-size: 16.5px;
       color: var(--ink-secondary);
       max-width: 560px;
       margin: 0 0 28px;
     }
+
     .hero-actions {
       display: flex;
       flex-wrap: wrap;
       gap: 12px;
       margin-bottom: 28px;
     }
+
     .btn {
       display: inline-flex;
       align-items: center;
@@ -195,21 +242,31 @@
       border: 1px solid transparent;
       transition: transform 0.18s ease, background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
     }
-    .btn:active { transform: translateY(1px); }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
     .btn-primary {
       background: var(--ink-primary);
       color: var(--bg-paper);
     }
-    .btn-primary:hover { background: var(--accent-crimson); }
+
+    .btn-primary:hover {
+      background: var(--accent-crimson);
+    }
+
     .btn-secondary {
       background: transparent;
       color: var(--ink-primary);
       border-color: var(--border-strong);
     }
+
     .btn-secondary:hover {
       background: var(--bg-soft);
       border-color: var(--ink-primary);
     }
+
     .btn-sm {
       min-height: 36px;
       padding: 6px 14px;
@@ -225,7 +282,11 @@
       font-size: 13px;
       color: var(--ink-stone);
     }
-    .hero-meta span strong { color: var(--ink-primary); font-weight: 600; }
+
+    .hero-meta span strong {
+      color: var(--ink-primary);
+      font-weight: 600;
+    }
 
     /* Editorial Dossier Card */
     .dossier-card {
@@ -238,6 +299,7 @@
       position: relative;
       overflow: hidden;
     }
+
     .dossier-card::after {
       content: "锦檀";
       position: absolute;
@@ -250,6 +312,7 @@
       pointer-events: none;
       line-height: 1;
     }
+
     .dossier-kicker {
       font-family: var(--font-mono);
       font-size: 11px;
@@ -258,6 +321,7 @@
       color: #DFC092;
       margin-bottom: 14px;
     }
+
     .dossier-quote {
       font-family: var(--font-serif);
       font-size: 25px;
@@ -266,6 +330,7 @@
       color: #FAF6F0;
       margin: 0 0 22px;
     }
+
     .dossier-facts {
       display: grid;
       gap: 12px;
@@ -274,19 +339,29 @@
       font-size: 13.5px;
       color: #D7CCC0;
     }
+
     .dossier-facts div {
       display: flex;
       justify-content: space-between;
       gap: 12px;
     }
-    .dossier-facts span:first-child { color: #A6988B; }
-    .dossier-facts strong { color: #FAF6F0; font-weight: 500; text-align: right; }
+
+    .dossier-facts span:first-child {
+      color: #A6988B;
+    }
+
+    .dossier-facts strong {
+      color: #FAF6F0;
+      font-weight: 500;
+      text-align: right;
+    }
 
     /* Sections */
     section {
       padding: 72px 0;
       border-bottom: 1px solid var(--border-hairline);
     }
+
     .section-head {
       display: flex;
       align-items: flex-end;
@@ -295,6 +370,7 @@
       margin-bottom: 36px;
       flex-wrap: wrap;
     }
+
     .section-num {
       font-family: var(--font-mono);
       font-size: 12px;
@@ -304,6 +380,7 @@
       display: block;
       margin-bottom: 6px;
     }
+
     h2 {
       font-family: var(--font-serif);
       font-size: clamp(30px, 4vw, 44px);
@@ -311,6 +388,7 @@
       margin: 0;
       font-weight: 700;
     }
+
     .section-desc {
       max-width: 480px;
       color: var(--ink-stone);
@@ -324,6 +402,7 @@
       grid-template-columns: repeat(3, 1fr);
       gap: 22px;
     }
+
     .editorial-box {
       background: var(--bg-card);
       border: 1px solid var(--border-hairline);
@@ -331,6 +410,7 @@
       padding: 26px 24px;
       box-shadow: var(--shadow-soft);
     }
+
     .editorial-box .tag {
       display: inline-block;
       font-family: var(--font-mono);
@@ -340,12 +420,14 @@
       color: var(--accent-crimson);
       margin-bottom: 10px;
     }
+
     .editorial-box h3 {
       font-family: var(--font-serif);
       font-size: 25px;
       margin: 0 0 10px;
       line-height: 1.2;
     }
+
     .editorial-box p {
       margin: 0;
       color: var(--ink-secondary);
@@ -363,6 +445,7 @@
       border: 1px solid var(--border-hairline);
       margin-bottom: 28px;
     }
+
     .tab-btn {
       min-height: 40px;
       padding: 8px 18px;
@@ -374,13 +457,22 @@
       font-weight: 600;
       transition: background 0.2s ease, color 0.2s ease;
     }
+
     .tab-btn.active {
       background: var(--ink-primary);
       color: var(--bg-paper);
     }
 
-    .char-panel { display: none; }
-    .char-panel.active { display: grid; grid-template-columns: 0.95fr 1.05fr; gap: 28px; }
+    .char-panel {
+      display: none;
+    }
+
+    .char-panel.active {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 28px;
+    }
+
     .char-summary {
       background: var(--bg-dark);
       color: var(--bg-paper);
@@ -391,6 +483,7 @@
       justify-content: space-between;
       gap: 20px;
     }
+
     .char-role {
       font-family: var(--font-mono);
       font-size: 11.5px;
@@ -399,17 +492,20 @@
       color: #DFC092;
       margin-bottom: 8px;
     }
+
     .char-name {
       font-family: var(--font-serif);
       font-size: 38px;
       line-height: 1.08;
       margin: 0 0 6px;
     }
+
     .char-sub {
       color: #C7BBAE;
       font-size: 14px;
       margin: 0 0 18px;
     }
+
     .char-quote {
       border-left: 2px solid #DFC092;
       padding-left: 14px;
@@ -419,6 +515,7 @@
       color: #FAF6F0;
       margin: 0;
     }
+
     .char-specs {
       display: grid;
       gap: 10px;
@@ -427,18 +524,24 @@
       font-size: 13.5px;
       color: #D7CCC0;
     }
-    .char-specs b { color: #DFC092; font-weight: 600; }
+
+    .char-specs b {
+      color: #DFC092;
+      font-weight: 600;
+    }
 
     .char-layers {
       display: grid;
       gap: 14px;
     }
+
     .layer-card {
       background: var(--bg-card);
       border: 1px solid var(--border-hairline);
       border-radius: var(--radius-md);
       padding: 20px 22px;
     }
+
     .layer-card h4 {
       margin: 0 0 6px;
       font-size: 14px;
@@ -446,6 +549,7 @@
       color: var(--accent-crimson);
       letter-spacing: 0.02em;
     }
+
     .layer-card p {
       margin: 0;
       font-size: 14.2px;
@@ -458,6 +562,7 @@
       grid-template-columns: repeat(5, 1fr);
       gap: 16px;
     }
+
     .estate-card {
       background: var(--bg-card);
       border: 1px solid var(--border-hairline);
@@ -467,6 +572,7 @@
       flex-direction: column;
       gap: 8px;
     }
+
     .estate-floor {
       font-family: var(--font-mono);
       font-size: 11px;
@@ -475,12 +581,14 @@
       text-transform: uppercase;
       letter-spacing: 0.08em;
     }
+
     .estate-card h3 {
       font-family: var(--font-serif);
       font-size: 21px;
       line-height: 1.2;
       margin: 0;
     }
+
     .estate-card p {
       margin: 0;
       font-size: 13.5px;
@@ -494,13 +602,16 @@
       gap: 28px;
       align-items: start;
     }
-    .builder-form, .xml-box {
+
+    .builder-form,
+    .xml-box {
       background: var(--bg-card);
       border: 1px solid var(--border-hairline);
       border-radius: var(--radius-lg);
       padding: 26px;
       box-shadow: var(--shadow-soft);
     }
+
     .preset-row {
       display: flex;
       flex-wrap: wrap;
@@ -509,6 +620,7 @@
       padding-bottom: 18px;
       border-bottom: 1px solid var(--border-hairline);
     }
+
     .preset-label {
       width: 100%;
       font-size: 12.5px;
@@ -516,6 +628,7 @@
       color: var(--ink-stone);
       margin-bottom: 4px;
     }
+
     .preset-btn {
       min-height: 36px;
       padding: 6px 14px;
@@ -527,28 +640,43 @@
       font-weight: 500;
       transition: background 0.18s, border-color 0.18s;
     }
+
     .preset-btn:hover {
       background: var(--bg-soft);
       border-color: var(--ink-primary);
     }
+
     .form-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 14px;
     }
-    .field { display: flex; flex-direction: column; gap: 6px; }
-    .field.full { grid-column: 1 / -1; }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .field.full {
+      grid-column: 1 / -1;
+    }
+
     .field label {
       font-size: 13px;
       font-weight: 600;
       color: var(--ink-primary);
     }
+
     .field small {
       font-size: 11.8px;
       color: var(--ink-stone);
       font-weight: 400;
     }
-    .field input, .field select, .field textarea {
+
+    .field input,
+    .field select,
+    .field textarea {
       width: 100%;
       padding: 10px 12px;
       border-radius: var(--radius-sm);
@@ -558,12 +686,19 @@
       font-size: 14px;
       transition: border-color 0.18s ease, box-shadow 0.18s ease;
     }
-    .field input:focus, .field select:focus, .field textarea:focus {
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
       outline: none;
       border-color: var(--accent-bronze);
       box-shadow: 0 0 0 3px rgba(150, 90, 40, 0.14);
     }
-    .field textarea { resize: vertical; min-height: 76px; }
+
+    .field textarea {
+      resize: vertical;
+      min-height: 76px;
+    }
 
     .xml-box {
       position: sticky;
@@ -572,6 +707,7 @@
       color: var(--bg-paper);
       border-color: #3D312A;
     }
+
     .xml-head {
       display: flex;
       justify-content: space-between;
@@ -579,11 +715,13 @@
       gap: 12px;
       margin-bottom: 12px;
     }
+
     .xml-head h3 {
       font-family: var(--font-serif);
       font-size: 24px;
       margin: 0;
     }
+
     .xml-badge {
       font-family: var(--font-mono);
       font-size: 11px;
@@ -593,6 +731,7 @@
       padding: 3px 9px;
       border-radius: 999px;
     }
+
     .xml-pre {
       background: #16110E;
       border: 1px solid #352B25;
@@ -608,21 +747,28 @@
       overflow-y: auto;
       margin: 0 0 16px;
     }
+
     .xml-actions {
       display: flex;
       flex-wrap: wrap;
       gap: 10px;
     }
+
     .xml-actions .btn-primary {
       background: #DFC092;
       color: #1F1713;
       flex: 1;
     }
-    .xml-actions .btn-primary:hover { background: #EBD2AC; }
+
+    .xml-actions .btn-primary:hover {
+      background: #EBD2AC;
+    }
+
     .xml-actions .btn-secondary {
       color: var(--bg-paper);
       border-color: rgba(245, 239, 230, 0.28);
     }
+
     .xml-actions .btn-secondary:hover {
       background: rgba(245, 239, 230, 0.1);
       border-color: #DFC092;
@@ -635,10 +781,12 @@
       gap: 28px;
       align-items: start;
     }
+
     .cmd-list {
       display: grid;
       gap: 10px;
     }
+
     .cmd-item {
       text-align: left;
       background: var(--bg-card);
@@ -647,10 +795,12 @@
       padding: 16px 18px;
       transition: border-color 0.2s, background 0.2s;
     }
+
     .cmd-item.active {
       border-color: var(--ink-primary);
       background: var(--bg-soft);
     }
+
     .cmd-item code {
       font-family: var(--font-mono);
       font-size: 13px;
@@ -659,12 +809,14 @@
       display: inline-block;
       margin-bottom: 4px;
     }
+
     .cmd-item strong {
       display: block;
       font-size: 15px;
       color: var(--ink-primary);
       margin-bottom: 3px;
     }
+
     .cmd-item span {
       display: block;
       font-size: 13.5px;
@@ -681,15 +833,53 @@
       flex-direction: column;
       justify-content: center;
     }
-    .preview-pane { display: none; }
-    .preview-pane.active { display: block; }
 
-    /* Embedded preview animations for the 4 commands */
-    @keyframes cdRec{0%,100%{opacity:1}50%{opacity:.2}}
-    @keyframes cdScan{0%{transform:translateY(-100%)}100%{transform:translateY(280%)}}
-    @keyframes cdEcg{0%{stroke-dashoffset:320}100%{stroke-dashoffset:0}}
-    @keyframes cdBeat{0%,100%{transform:scale(1)}18%{transform:scale(1.18)}36%{transform:scale(1)}}
-    @keyframes cdWave{0%,100%{transform:scaleY(.35)}50%{transform:scaleY(1)}}
+    .preview-pane {
+      display: none;
+    }
+
+    .preview-pane.active {
+      display: block;
+    }
+
+    /* Embedded preview animations for the 3 commands */
+    @keyframes cdEcg {
+      0% {
+        stroke-dashoffset: 320
+      }
+
+      100% {
+        stroke-dashoffset: 0
+      }
+    }
+
+    @keyframes cdBeat {
+
+      0%,
+      100% {
+        transform: scale(1)
+      }
+
+      18% {
+        transform: scale(1.18)
+      }
+
+      36% {
+        transform: scale(1)
+      }
+    }
+
+    @keyframes cdWave {
+
+      0%,
+      100% {
+        transform: scaleY(.35)
+      }
+
+      50% {
+        transform: scaleY(1)
+      }
+    }
 
     .demo-phone {
       max-width: 340px;
@@ -701,6 +891,7 @@
       color: #F5EFE6;
       box-shadow: 0 20px 44px rgba(0, 0, 0, 0.32);
     }
+
     .demo-phone .sbar {
       display: flex;
       justify-content: space-between;
@@ -709,6 +900,7 @@
       color: #B8ACA0;
       margin-bottom: 10px;
     }
+
     .demo-msg {
       padding: 9px 12px;
       border-radius: 13px;
@@ -718,17 +910,20 @@
       background: #28201B;
       border: 1px solid #3E322B;
     }
+
     .demo-msg.out {
       background: linear-gradient(135deg, #522424, #3A1A1A);
       border-color: #7C3838;
       margin-left: 34px;
     }
+
     .demo-msg b {
       display: block;
       font-size: 10.5px;
       color: #E4C79B;
       margin-bottom: 2px;
     }
+
     .demo-bars {
       display: inline-flex;
       align-items: center;
@@ -736,6 +931,7 @@
       height: 12px;
       margin-right: 6px;
     }
+
     .demo-bars i {
       width: 2.5px;
       height: 100%;
@@ -744,40 +940,13 @@
       display: block;
       animation: cdWave 1.1s ease-in-out infinite;
     }
-    .demo-bars i:nth-child(2){animation-delay:.16s}
-    .demo-bars i:nth-child(3){animation-delay:.32s}
 
-    .demo-cam {
-      position: relative;
-      overflow: hidden;
-      background: #161311;
-      border: 1px solid #3D332D;
-      border-radius: 12px;
-      padding: 16px;
-      color: #E7DFD5;
-      font-family: var(--font-mono);
-      font-size: 12px;
+    .demo-bars i:nth-child(2) {
+      animation-delay: .16s
     }
-    .demo-cam::after {
-      content: "";
-      position: absolute;
-      left: 0; right: 0; top: 0;
-      height: 34%;
-      background: linear-gradient(180deg, transparent, rgba(228,199,155,.08), transparent);
-      animation: cdScan 4.2s linear infinite;
-      pointer-events: none;
-    }
-    .demo-rec {
-      color: #F87171;
-      font-weight: 700;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-    .demo-rec i {
-      width: 7px; height: 7px; border-radius: 50%;
-      background: #F87171; display: inline-block;
-      animation: cdRec 1.1s infinite;
+
+    .demo-bars i:nth-child(3) {
+      animation-delay: .32s
     }
 
     .demo-pulse {
@@ -787,11 +956,23 @@
       padding: 16px;
       color: #F5EFE6;
     }
-    .demo-ecg { width: 100%; height: 34px; display: block; margin: 6px 0 12px; }
-    .demo-ecg path {
-      fill: none; stroke: #DC2626; stroke-width: 2; stroke-linecap: round;
-      stroke-dasharray: 320; animation: cdEcg 2.6s linear infinite;
+
+    .demo-ecg {
+      width: 100%;
+      height: 34px;
+      display: block;
+      margin: 6px 0 12px;
     }
+
+    .demo-ecg path {
+      fill: none;
+      stroke: #DC2626;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-dasharray: 320;
+      animation: cdEcg 2.6s linear infinite;
+    }
+
     .demo-mem {
       background: linear-gradient(160deg, #FAF6F0, #EAE0D2);
       border: 1px solid #C8B8A2;
@@ -808,16 +989,20 @@
       border: 1px solid var(--border-hairline);
       border-radius: var(--radius-md);
     }
+
     table {
       width: 100%;
       border-collapse: collapse;
       font-size: 14px;
     }
-    th, td {
+
+    th,
+    td {
       padding: 13px 16px;
       text-align: left;
       border-bottom: 1px solid var(--border-hairline);
     }
+
     th {
       font-size: 12px;
       font-family: var(--font-mono);
@@ -826,7 +1011,11 @@
       color: var(--ink-stone);
       background: var(--bg-soft);
     }
-    tr:last-child td { border-bottom: none; }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
     td code {
       font-family: var(--font-mono);
       font-size: 12.5px;
@@ -842,6 +1031,7 @@
       grid-template-columns: 1fr 1fr;
       gap: 22px;
     }
+
     .transfer-card {
       background: var(--bg-card);
       border: 1px solid var(--border-hairline);
@@ -851,11 +1041,13 @@
       flex-direction: column;
       gap: 14px;
     }
+
     .transfer-card h3 {
       font-family: var(--font-serif);
       font-size: 26px;
       margin: 0;
     }
+
     .transfer-card pre {
       margin: 0;
       background: var(--bg-paper);
@@ -897,31 +1089,70 @@
       pointer-events: none;
       transition: opacity 0.22s ease, transform 0.22s ease;
     }
+
     .toast.show {
       opacity: 1;
       transform: translateY(0);
     }
 
     @media (max-width: 980px) {
-      .hero-grid, .char-panel.active, .builder-grid, .cmd-layout, .transfer-grid {
+
+      .hero-grid,
+      .char-panel.active,
+      .builder-grid,
+      .cmd-layout,
+      .transfer-grid {
         grid-template-columns: 1fr;
       }
-      .story-grid { grid-template-columns: 1fr; }
-      .estate-grid { grid-template-columns: repeat(2, 1fr); }
-      .xml-box { position: static; }
+
+      .story-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .estate-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .xml-box {
+        position: static;
+      }
     }
+
     @media (max-width: 640px) {
-      .form-grid, .estate-grid { grid-template-columns: 1fr; }
-      .nav-links { display: none; }
-      .hero { padding: 48px 0 44px; }
-      section { padding: 52px 0; }
+
+      .form-grid,
+      .estate-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .hero {
+        padding: 48px 0 44px;
+      }
+
+      section {
+        padding: 52px 0;
+      }
     }
+
     @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      *, *::before, *::after { animation: none !important; transition: none !important; }
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        animation: none !important;
+        transition: none !important;
+      }
     }
   </style>
 </head>
+
 <body>
   <header class="topbar">
     <div class="container topbar-inner">
@@ -933,7 +1164,7 @@
         <a href="#boicanh">Bối Cảnh</a>
         <a href="#nhanvat">Nhân Vật</a>
         <a href="#dinhthu">Dinh Thự</a>
-        <a href="#lenh">4 Lệnh</a>
+        <a href="#lenh">3 Lệnh</a>
         <a href="#chuyensinh">Chuyển Sinh</a>
         <a href="#hoso" class="nav-cta">Lập Hồ Sơ XML</a>
       </nav>
@@ -948,18 +1179,24 @@
           <div class="eyebrow">Thượng Hải · Hào Môn Hiện Đại · Song Tuyến</div>
           <h1>Danh Phận Sau Cánh Cửa Khép</h1>
           <p class="hero-lead">
-            Bảy năm trước, anh chọn London và chiếc ghế thừa kế. Ba tháng trước, bạn bước vào Cẩm Đàn Công Quán với bản thỏa thuận liên hôn cùng cha anh. Dưới một mái hiên đầy tai mắt quản gia, quá khứ chưa kịp nguội nay đối đầu trực diện với quyền lực của người đang nắm danh phận.
+            Bảy năm trước, anh chọn London và chiếc ghế thừa kế. Ba tháng trước, bạn bước vào Cẩm Đàn Công Quán với bản
+            thỏa thuận liên hôn cùng cha anh. Dưới một mái hiên đầy tai mắt quản gia, quá khứ chưa kịp nguội nay đối đầu
+            trực diện với quyền lực của người đang nắm danh phận.
           </p>
           <div class="hero-actions">
             <a href="#hoso" class="btn btn-primary">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <path d="M12 20h9" />
+                <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z" />
+              </svg>
               Lập Hồ Sơ &amp; Xuất XML
             </a>
             <a href="#nhanvat" class="btn btn-secondary">Xem Hồ Sơ 2 Cha Con</a>
           </div>
           <div class="hero-meta">
             <span><strong>Mốc mở màn:</strong> Tháng thứ 3 sau ngày cưới</span>
-            <span><strong>Độ tuổi bạn:</strong> Để mở (trưởng thành 18+)</span>
+            <span><strong>Độ tuổi bạn:</strong> 26 tuổi (bằng tuổi Chiêu Hoài)</span>
             <span><strong>Cán cân:</strong> Song tuyến ngang sức</span>
           </div>
         </div>
@@ -967,7 +1204,8 @@
         <aside class="dossier-card" aria-label="Tóm tắt kịch tính">
           <div class="dossier-kicker">Hồ Sơ Dinh Thự · Đường Ngô Đồng</div>
           <p class="dossier-quote">
-            “Ông không biết bảy năm trước hai người từng là tình đầu. Ông chỉ thấy ánh mắt ghen tuông của con trai mình — và ông không định nhường bất cứ thứ gì đang ở trong tay.”
+            “Ông không biết bảy năm trước hai người từng là tình đầu. Ông chỉ thấy ánh mắt ghen tuông của con trai mình
+            — và ông không định nhường bất cứ thứ gì đang ở trong tay.”
           </p>
           <div class="dossier-facts">
             <div><span>Con chồng (Tình đầu)</span><strong>Lục Chiêu Hoài · 26 tuổi</strong></div>
@@ -988,7 +1226,8 @@
             <h2>Ba Mốc Thời Gian Định Hình Cẩm Đàn</h2>
           </div>
           <p class="section-desc">
-            Một bản thỏa thuận liên hôn, một mối tình đầu dang dở bảy năm, và một người cha năm mươi sáu tuổi đủ từng trải để không bao giờ để lộ sơ hở.
+            Một bản thỏa thuận liên hôn, một mối tình đầu dang dở bảy năm, và một người cha năm mươi sáu tuổi đủ từng
+            trải để không bao giờ để lộ sơ hở.
           </p>
         </div>
 
@@ -997,21 +1236,27 @@
             <span class="tag">7 Năm Trước · Thượng Hải</span>
             <h3>Lời Chia Tay Trước Chuyến Bay London</h3>
             <p>
-              Bạn và Lục Chiêu Hoài yêu nhau trọn năm cuối cấp ba. Ngay khi rời trường, chính anh là người lạnh lùng nói lời chia tay để đi du học — vì tham vọng ngồi vào chiếc ghế thừa kế Lục Thị và sự ích kỷ của tuổi trẻ không muốn bị tình cảm níu chân.
+              Bạn và Lục Chiêu Hoài yêu nhau trọn năm cuối cấp ba. Ngay khi rời trường, chính anh là người lạnh lùng nói
+              lời chia tay để đi du học — vì tham vọng ngồi vào chiếc ghế thừa kế Lục Thị và sự ích kỷ của tuổi trẻ
+              không muốn bị tình cảm níu chân.
             </p>
           </article>
           <article class="editorial-box">
             <span class="tag">3 Tháng Trước · Liên Hôn</span>
             <h3>Bước Qua Cổng Cẩm Đàn Công Quán</h3>
             <p>
-              Một bản thỏa thuận liên hôn gia tộc đưa bạn trở thành vợ trẻ của Chủ tịch Lục Minh Hạc. Khi Chiêu Hoài về nước kế thừa sự nghiệp của cha, người yêu cũ năm nào nay đã ngồi ngay bên cạnh ông trên bàn ăn gia đình với danh phận mẹ kế.
+              Một bản thỏa thuận liên hôn gia tộc đưa bạn trở thành vợ trẻ của Chủ tịch Lục Minh Hạc. Khi Chiêu Hoài về
+              nước kế thừa sự nghiệp của cha, người yêu cũ năm nào nay đã ngồi ngay bên cạnh ông trên bàn ăn gia đình
+              với danh phận mẹ kế.
             </p>
           </article>
           <article class="editorial-box">
             <span class="tag">Hiện Tại · Đêm Mưa Thu</span>
             <h3>Lạnh Nhạt Bên Ngoài, Sóng Ngầm Bên Trong</h3>
             <p>
-              Chiêu Hoài bài xích và mỉa mai bạn trước mặt người làm nhưng lại bực dọc, ghen tị mỗi khi thấy cha chạm vào bạn. Lục Minh Hạc chưa biết chuyện 7 năm trước — nhưng đã nhìn thấu cơn ghen của con trai và cố tình thân mật để khẳng định chủ quyền.
+              Chiêu Hoài bài xích và mỉa mai bạn trước mặt người làm nhưng lại bực dọc, ghen tị mỗi khi thấy cha chạm
+              vào bạn. Lục Minh Hạc chưa biết chuyện 7 năm trước — nhưng đã nhìn thấu cơn ghen của con trai và cố tình
+              thân mật để khẳng định chủ quyền.
             </p>
           </article>
         </div>
@@ -1027,14 +1272,16 @@
             <h2>Hai Người Đàn Ông &amp; Tai Mắt Dinh Thự</h2>
           </div>
           <p class="section-desc">
-            Chọn từng hồ sơ bên dưới để nắm rõ khí chất, mùi hương, lịch sinh hoạt và điểm yếu tâm lý của từng người trong Cẩm Đàn Công Quán.
+            Chọn từng hồ sơ bên dưới để nắm rõ khí chất, mùi hương, lịch sinh hoạt và điểm yếu tâm lý của từng người
+            trong Cẩm Đàn Công Quán.
           </p>
         </div>
 
         <div class="tab-bar" role="tablist" aria-label="Chọn nhân vật">
           <button class="tab-btn active" role="tab" aria-selected="true" data-char="son">Lục Chiêu Hoài (26)</button>
           <button class="tab-btn" role="tab" aria-selected="false" data-char="father">Lục Minh Hạc (56)</button>
-          <button class="tab-btn" role="tab" aria-selected="false" data-char="staff">Quản Gia Tần &amp; Người Làm</button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-char="staff">Quản Gia Tần &amp; Người
+            Làm</button>
         </div>
 
         <div id="char-son" class="char-panel active" role="tabpanel">
@@ -1043,26 +1290,31 @@
               <div class="char-role">Con Chồng · Tình Đầu 7 Năm Trước · Phó Tổng Lục Thị</div>
               <h3 class="char-name">Lục Chiêu Hoài</h3>
               <p class="char-sub">陆昭怀 · 26 tuổi · Cao 1m85 · Tầng 3 Cẩm Đàn Công Quán</p>
-              <blockquote class="char-quote">“Phu nhân đứng gần như vậy, không sợ Quản gia Tần nhìn thấy rồi báo lại với cha tôi sao?”</blockquote>
+              <blockquote class="char-quote">“Phu nhân đứng gần như vậy, không sợ Quản gia Tần nhìn thấy rồi báo lại với
+                cha tôi sao?”</blockquote>
             </div>
             <div class="char-specs">
               <div><b>Mùi hương:</b> Gỗ tuyết tùng lạnh, thuốc lá bạc hà mảnh ngoài ban công, hơi sương đêm Thượng Hải.</div>
-              <div><b>Diện mạo:</b> Vest may đo tối màu hoặc sơ mi xắn tay khuỷu, đồng hồ cơ mặt đen dây thép, quai hàm sắc.</div>
-              <div><b>Lịch sinh hoạt:</b> Rời nhà 07:45 đến Lục Gia Chủy, về 20:00–22:30; đêm muộn hay ra ban công tầng 3 hoặc xuống hầm rượu.</div>
+              <div><b>Diện mạo &amp; Thói quen:</b> Vest may đo tối màu hoặc sơ mi xắn tay khuỷu, đồng hồ cơ mặt đen; uống cà phê đen không đường, hay tự lái sedan đen nhám khi căng thẳng.</div>
+              <div><b>Lịch sinh hoạt &amp; Quyền lực:</b> Rời nhà 07:45 đến Lục Gia Chủy thúc đẩy thương vụ tái cấu trúc cần chữ ký duyệt của cha, về 20:00–22:30; đêm muộn hay ra ban công tầng 3 hoặc xuống hầm rượu.</div>
             </div>
           </div>
           <div class="char-layers">
             <div class="layer-card">
               <h4>Lớp Vỏ Ngoài — Bài Xích &amp; Mỉa Mai</h4>
-              <p>Cố tình gọi bạn là “Phu nhân” hoặc “Mợ” bằng tông giọng lạnh nhạt, giữ khoảng cách lễ nghĩa sắc lẹm trước mặt người làm để che giấu sự chao đảo từ ngày bạn bước vào nhà.</p>
+              <p>Cố tình gọi bạn là “Phu nhân” hoặc “Mợ” bằng tông giọng lạnh nhạt, giữ khoảng cách lễ nghĩa sắc lẹm
+                trước mặt người làm để che giấu sự chao đảo từ ngày bạn bước vào nhà.</p>
             </div>
             <div class="layer-card">
               <h4>Tầng Giữa — Phản Xạ Cơ Thể &amp; Cơn Ghen Không Danh Phận</h4>
-              <p>Mỗi lần bạn tiến lại gần nửa bước, hơi thở anh khựng lại trước cả lý trí. Khi thấy Lục Minh Hạc đặt tay lên eo bạn hay nói chuyện thân mật, anh siết chặt quai hàm đầy bực dọc nhưng bất lực vì không có tư cách xen vào.</p>
+              <p>Mỗi lần bạn tiến lại gần nửa bước, hơi thở anh khựng lại trước cả lý trí. Khi thấy Lục Minh Hạc đặt tay
+                lên eo bạn hay nói chuyện thân mật, anh siết chặt quai hàm đầy bực dọc nhưng bất lực vì không có tư cách
+                xen vào.</p>
             </div>
             <div class="layer-card">
               <h4>Tầng Sâu — Hối Hận Muộn Màng &amp; Khát Khao Chiếm Lại</h4>
-              <p>Tham vọng 7 năm trước nay quay lại cắn ngược vào lòng tự tôn. Sau cánh cửa đóng kín, lớp vỏ lạnh nhạt dễ vỡ vụn nhất khi bạn bất ngờ tiến sát hoặc nhắc khẽ một mảnh ký ức năm 18 tuổi.</p>
+              <p>Tham vọng 7 năm trước nay quay lại cắn ngược vào lòng tự tôn. Sau cánh cửa đóng kín, lớp vỏ lạnh nhạt
+                dễ vỡ vụn nhất khi bạn bất ngờ tiến sát hoặc nhắc khẽ một mảnh ký ức năm 18 tuổi.</p>
             </div>
           </div>
         </div>
@@ -1073,26 +1325,31 @@
               <div class="char-role">Chồng (Liên Hôn) · Gia Chủ · Chủ Tịch Tập Đoàn Lục Thị</div>
               <h3 class="char-name">Lục Minh Hạc</h3>
               <p class="char-sub">陆明鹤 · 56 tuổi · Cao 1m81 · Tầng 2 Thư Phòng &amp; Phòng Chính</p>
-              <blockquote class="char-quote">“Lại đây ngồi cạnh anh. Chiêu Hoài, báo cáo dự án cứ đọc tiếp đi — không cần ngại.”</blockquote>
+              <blockquote class="char-quote">“Lại đây ngồi cạnh anh. Chiêu Hoài, báo cáo dự án cứ đọc tiếp đi — không
+                cần ngại.”</blockquote>
             </div>
             <div class="char-specs">
               <div><b>Mùi hương:</b> Trầm hương ấm, trà Phổ Nhĩ lâu năm, thoảng nhẹ hương gỗ tuyết tùng.</div>
-              <div><b>Diện mạo:</b> Phong độ rắn rỏi, tóc đen điểm sợi bạc nơi thái dương, sơ mi lụa tối màu hoặc áo len cashmere, chuỗi hạt trầm hương ở cổ tay trái.</div>
-              <div><b>Lịch sinh hoạt:</b> 06:00 uống trà cánh Đông; 08:30–18:30 tại tập đoàn; tối dùng cơm nhà rồi làm việc ở Thư phòng tầng 2 đến 23:00.</div>
+              <div><b>Diện mạo &amp; Thói quen:</b> Phong độ rắn rỏi, tóc đen điểm sợi bạc nơi thái dương, chuỗi hạt trầm hương ở cổ tay trái; tự tráng ấm tử sa pha trà, nhớ chính xác khẩu vị của bạn rồi dặn kín Quản gia Tần.</div>
+              <div><b>Lịch sinh hoạt &amp; Quyền lực:</b> 06:00 uống trà cánh Đông; 08:30–18:30 tại tập đoàn; đang dùng dự án Lục Gia Chủy và cơn ghen của con trai như bài kiểm tra bản lĩnh kế nghiệp; tối làm việc ở Thư phòng tầng 2 đến 23:00.</div>
             </div>
           </div>
           <div class="char-layers">
             <div class="layer-card">
               <h4>Lớp Vỏ Ngoài — Điềm Đạm &amp; Nuông Chiều Từng Trải</h4>
-              <p>Dù hôn nhân bắt đầu từ bản thỏa thuận gia tộc, sau 3 tháng sống chung ông thực sự bị thu hút bởi bạn. Ông chăm sóc tỉ mỉ, đứng chắn mọi áp lực họ hàng và luôn giữ phong thái ung dung.</p>
+              <p>Dù hôn nhân bắt đầu từ bản thỏa thuận gia tộc, sau 3 tháng sống chung ông thực sự bị thu hút bởi bạn.
+                Ông chăm sóc tỉ mỉ, đứng chắn mọi áp lực họ hàng và luôn giữ phong thái ung dung.</p>
             </div>
             <div class="layer-card">
               <h4>Tầng Giữa — Nhìn Thấu Cơn Ghen &amp; Khẳng Định Chủ Quyền</h4>
-              <p>Ông <strong>chưa hề biết</strong> quá khứ 7 năm trước, nhưng đủ sắc sảo để đọc vị ánh mắt ghen tuông của con trai. Thay vì nổi nóng, ông cố tình chạm vào eo, chỉnh cổ áo hoặc giữ bạn ngồi sát cạnh mình ngay trước mặt Chiêu Hoài.</p>
+              <p>Ông <strong>chưa hề biết</strong> quá khứ 7 năm trước, nhưng đủ sắc sảo để đọc vị ánh mắt ghen tuông
+                của con trai. Thay vì nổi nóng, ông cố tình chạm vào eo, chỉnh cổ áo hoặc giữ bạn ngồi sát cạnh mình
+                ngay trước mặt Chiêu Hoài.</p>
             </div>
             <div class="layer-card">
               <h4>Tầng Sâu — Kiểm Soát Ngầm &amp; Không Bao Giờ Nhường Bước</h4>
-              <p>Nắm trong tay danh phận hợp pháp lẫn quyền thừa kế Lục Thị, Lục Minh Hạc không bao giờ dễ dàng để con trai cướp đi người phụ nữ đang nằm trong vòng tay mình.</p>
+              <p>Nắm trong tay danh phận hợp pháp lẫn quyền thừa kế Lục Thị, Lục Minh Hạc không bao giờ dễ dàng để con
+                trai cướp đi người phụ nữ đang nằm trong vòng tay mình.</p>
             </div>
           </div>
         </div>
@@ -1103,26 +1360,33 @@
               <div class="char-role">Nhịp Sinh Hoạt Dinh Thự · Áp Lực Giữ Kẽ</div>
               <h3 class="char-name">Quản Gia Tần &amp; Đội Ngũ</h3>
               <p class="char-sub">Tần Thúc (61 tuổi) · Cô Trương (52 tuổi) · Trợ lý Thẩm Duệ (27 tuổi)</p>
-              <blockquote class="char-quote">“Phu nhân, Chủ tịch dặn trà Phổ Nhĩ tối nay đã pha sẵn ở phòng trà cánh Đông rồi ạ.”</blockquote>
+              <blockquote class="char-quote">“Phu nhân, Chủ tịch dặn trà Phổ Nhĩ tối nay đã pha sẵn ở phòng trà cánh
+                Đông rồi ạ.”</blockquote>
             </div>
             <div class="char-specs">
-              <div><b>Quản gia Tần:</b> 25 năm phục vụ nhà họ Lục, trung thành tuyệt đối với Lục Minh Hạc, đi đứng cực nhẹ và nắm mọi lịch ra vào.</div>
-              <div><b>Cô Trương &amp; giúp việc:</b> Làm việc từ 06:30 đến 21:30 ở tầng 1 và khu vực chung, luôn giữ phép tắc im lặng.</div>
-              <div><b>Thẩm Duệ:</b> Bạn học London kiêm trợ lý riêng của Chiêu Hoài, thỉnh thoảng ghé nhà đưa hồ sơ.</div>
+              <div><b>Quản gia Tần:</b> 25 năm phục vụ nhà họ Lục, trung thành tuyệt đối với Lục Minh Hạc, đi đứng cực
+                nhẹ và nắm mọi lịch ra vào.</div>
+              <div><b>Cô Trương &amp; giúp việc:</b> Làm việc từ 06:30 đến 21:30 ở tầng 1 và khu vực chung, luôn giữ
+                phép tắc im lặng.</div>
+              <div><b>Thẩm Duệ:</b> Bạn học London kiêm trợ lý riêng của Chiêu Hoài, thỉnh thoảng ghé nhà đưa hồ sơ.
+              </div>
             </div>
           </div>
           <div class="char-layers">
             <div class="layer-card">
               <h4>Sức Nặng Của “Vách Có Tai”</h4>
-              <p>Mọi ánh nhìn quá lâu trên bàn ăn hay tiếng bước chân dừng lại ngoài cửa hành lang đều có thể lọt vào mắt Quản gia Tần — khiến những khoảnh khắc lén lút càng thêm nghẹt thở.</p>
+              <p>Mọi ánh nhìn quá lâu trên bàn ăn hay tiếng bước chân dừng lại ngoài cửa hành lang đều có thể lọt vào
+                mắt Quản gia Tần — khiến những khoảnh khắc lén lút càng thêm nghẹt thở.</p>
             </div>
             <div class="layer-card">
               <h4>Khung Giờ An Toàn &amp; Điểm Mù</h4>
-              <p>Sau 21:30, người làm rút về khu phụ; tầng 3 và Hầm rượu tầng hầm trở thành không gian vắng người nhất, nhưng hệ thống cảm biến ánh sáng hành lang vẫn ghi nhận mọi chuyển động.</p>
+              <p>Sau 21:30, người làm rút về khu phụ; tầng 3 và Hầm rượu tầng hầm trở thành không gian vắng người nhất,
+                nhưng hệ thống cảm biến ánh sáng hành lang vẫn ghi nhận mọi chuyển động.</p>
             </div>
             <div class="layer-card">
               <h4>Sự Công Bằng Của Manh Mối</h4>
-              <p>Người làm không tự nhiên biết bí mật của bạn. Họ chỉ nhận ra và báo lại khi thực sự chứng kiến dấu vết rõ ràng trong khung giờ sinh hoạt.</p>
+              <p>Người làm không tự nhiên biết bí mật của bạn. Họ chỉ nhận ra và báo lại khi thực sự chứng kiến dấu vết
+                rõ ràng trong khung giờ sinh hoạt.</p>
             </div>
           </div>
         </div>
@@ -1138,19 +1402,22 @@
             <h2>Năm Khu Vực Của Cẩm Đàn Công Quán</h2>
           </div>
           <p class="section-desc">
-            Tọa lạc sau bức tường đá cao trên đường Ngô Đồng (Tĩnh An, Thượng Hải) — mỗi tầng mang một mức độ riêng tư và áp lực khác nhau.
+            Tọa lạc sau bức tường đá cao trên đường Ngô Đồng (Tĩnh An, Thượng Hải) — mỗi tầng mang một mức độ riêng tư
+            và áp lực khác nhau.
           </p>
         </div>
         <div class="estate-grid">
           <div class="estate-card">
             <span class="estate-floor">Tầng 1 · Khu Chung</span>
             <h3>Phòng Khách Đá Xám &amp; Phòng Ăn</h3>
-            <p>Nơi quản gia và người làm thường xuyên qua lại; sân khấu cho những màn khẳng định chủ quyền tinh tế của Lục Minh Hạc.</p>
+            <p>Nơi quản gia và người làm thường xuyên qua lại; sân khấu cho những màn khẳng định chủ quyền tinh tế của
+              Lục Minh Hạc.</p>
           </div>
           <div class="estate-card">
             <span class="estate-floor">Tầng 1 · Cánh Đông</span>
             <h3>Phòng Trà Vườn Trúc</h3>
-            <p>Hành lang kính nhìn ra vườn trúc mưa rơi, đậm mùi trà Phổ Nhĩ — nơi Lục Minh Hạc hay gọi bạn sang ngồi riêng.</p>
+            <p>Hành lang kính nhìn ra vườn trúc mưa rơi, đậm mùi trà Phổ Nhĩ — nơi Lục Minh Hạc hay gọi bạn sang ngồi
+              riêng.</p>
           </div>
           <div class="estate-card">
             <span class="estate-floor">Tầng 2 · Quyền Lực</span>
@@ -1160,7 +1427,8 @@
           <div class="estate-card">
             <span class="estate-floor">Tầng 3 · Tách Biệt</span>
             <h3>Cánh Phòng Chiêu Hoài &amp; Ban Công</h3>
-            <p>Nơi anh đứng hút thuốc nhìn xuống hàng ngô đồng mỗi đêm, giấu cơn ghen và những mảnh ký ức 7 năm trước.</p>
+            <p>Nơi anh đứng hút thuốc nhìn xuống hàng ngô đồng mỗi đêm, giấu cơn ghen và những mảnh ký ức 7 năm trước.
+            </p>
           </div>
           <div class="estate-card">
             <span class="estate-floor">Tầng Hầm · Điểm Nóng</span>
@@ -1180,7 +1448,8 @@
             <h2>Tạo Hồ Sơ &amp; Xuất Khối XML Chuẩn</h2>
           </div>
           <p class="section-desc">
-            Điền thông tin hoặc chọn nhanh một hình mẫu bên dưới. Khối <code>&lt;user_profile&gt;</code> XML được cập nhật tức thì — chỉ cần sao chép và dán vào phòng chat để bắt đầu ngay.
+            Điền thông tin hoặc chọn nhanh một hình mẫu bên dưới. Khối <code>&lt;user_profile&gt;</code> XML được cập
+            nhật tức thì — chỉ cần sao chép và dán vào phòng chat để bắt đầu ngay.
           </p>
         </div>
 
@@ -1199,8 +1468,8 @@
                 <input id="f-name" type="text" placeholder="Ví dụ: Tô Vãn Đường" />
               </div>
               <div class="field">
-                <label for="f-age">Độ tuổi <small>(để trống = để mở trưởng thành)</small></label>
-                <input id="f-age" type="text" placeholder="Để trống nếu muốn để mở" />
+                <label for="f-age">Độ tuổi <small>(cố định bằng tuổi Lục Chiêu Hoài)</small></label>
+                <input id="f-age" type="text" value="26" readonly />
               </div>
               <div class="field">
                 <label for="f-pronoun-son">Xưng hô với Lục Chiêu Hoài (26)</label>
@@ -1212,22 +1481,26 @@
               </div>
               <div class="field full">
                 <label for="f-marriage">Bối cảnh thỏa thuận liên hôn gia tộc</label>
-                <textarea id="f-marriage" placeholder="Lý do bạn ký thỏa thuận kết hôn với Lục Minh Hạc 3 tháng trước..."></textarea>
+                <textarea id="f-marriage"
+                  placeholder="Lý do bạn ký thỏa thuận kết hôn với Lục Minh Hạc 3 tháng trước..."></textarea>
               </div>
               <div class="field full">
                 <label for="f-appearance">Ngoại hình &amp; Mùi hương đặc trưng</label>
-                <textarea id="f-appearance" placeholder="Dáng người, mái tóc, phong cách ăn mặc, mùi nước hoa..."></textarea>
+                <textarea id="f-appearance"
+                  placeholder="Dáng người, mái tóc, phong cách ăn mặc, mùi nước hoa..."></textarea>
               </div>
               <div class="field full">
                 <label for="f-personality">Tính cách &amp; Cách phản ứng trước áp lực danh phận</label>
-                <textarea id="f-personality" placeholder="Cách bạn đáp trả sự mỉa mai của Chiêu Hoài và sự kiểm soát của Minh Hạc..."></textarea>
+                <textarea id="f-personality"
+                  placeholder="Cách bạn đáp trả sự mỉa mai của Chiêu Hoài và sự kiểm soát của Minh Hạc..."></textarea>
               </div>
               <div class="field">
                 <label for="f-route">Hướng phát triển mong muốn</label>
                 <select id="f-route">
                   <option value="Song tuyến ngang sức">Song tuyến ngang sức (2 cha con)</option>
                   <option value="Nghiêng về Lục Chiêu Hoài (vẫn giữ áp lực từ cha)">Nghiêng về Lục Chiêu Hoài</option>
-                  <option value="Nghiêng về Lục Minh Hạc (vẫn giữ cơn ghen của con chồng)">Nghiêng về Lục Minh Hạc</option>
+                  <option value="Nghiêng về Lục Minh Hạc (vẫn giữ cơn ghen của con chồng)">Nghiêng về Lục Minh Hạc
+                  </option>
                 </select>
               </div>
               <div class="field">
@@ -1240,7 +1513,8 @@
                 </select>
               </div>
               <div class="field full">
-                <label for="f-secret">Bí mật riêng <small>(được giữ kín hoàn toàn cho đến khi bạn tự để lộ)</small></label>
+                <label for="f-secret">Bí mật riêng <small>(được giữ kín hoàn toàn cho đến khi bạn tự để
+                    lộ)</small></label>
                 <textarea id="f-secret" placeholder="Một bí mật cả hai cha con đều chưa biết..."></textarea>
               </div>
             </div>
@@ -1254,7 +1528,11 @@
             <pre class="xml-pre" id="xmlOutput" aria-live="polite"></pre>
             <div class="xml-actions">
               <button type="button" class="btn btn-primary" id="btnCopyFull">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  aria-hidden="true">
+                  <rect width="14" height="14" x="8" y="8" rx="2" />
+                  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+                </svg>
                 Sao chép XML + Mở màn
               </button>
               <button type="button" class="btn btn-secondary" id="btnCopyXmlOnly">Chỉ chép XML</button>
@@ -1264,35 +1542,33 @@
       </div>
     </section>
 
-    <!-- 4 ANIMATED COMMANDS & CHEAT SHEET -->
+    <!-- 3 ANIMATED COMMANDS & CHEAT SHEET -->
     <section id="lenh">
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="section-num">05 · 4 Lệnh Tương Tác &amp; Điều Khiển</span>
-            <h2>Xem Trước Bốn Lệnh Chuyển Động</h2>
+            <span class="section-num">05 · 3 Lệnh Tương Tác &amp; Điều Khiển</span>
+            <h2>Xem Trước Ba Lệnh Chuyển Động</h2>
           </div>
           <p class="section-desc">
-            Gõ lệnh trực tiếp vào khung chat bất kỳ lúc nào để mở giao diện chuyển động trong truyện. Thông báo hệ thống hiển thị riêng bằng khung trích dẫn sạch gọn.
+            Gõ lệnh trực tiếp vào khung chat bất kỳ lúc nào để mở giao diện chuyển động trong truyện. Thông báo hệ thống
+            hiển thị riêng bằng khung trích dẫn sạch gọn.
           </p>
         </div>
 
         <div class="cmd-layout">
-          <div class="cmd-list" role="tablist" aria-label="Xem trước 4 lệnh tương tác">
+          <div class="cmd-list" role="tablist" aria-label="Xem trước 3 lệnh tương tác">
             <button type="button" class="cmd-item active" data-cmd="phone">
               <code>/phone · /chat [Tên]</code>
               <strong>Điện Thoại Cẩm Đàn (3 Tab)</strong>
-              <span>Xem tin nhắn WeChat, bấm nghe tin nhắn thoại, kiểm tra cuộc gọi nhỡ và lịch trình hai cha con.</span>
-            </button>
-            <button type="button" class="cmd-item" data-cmd="camera">
-              <code>/camera</code>
-              <strong>Nhật Ký Camera &amp; Cảm Biến Dinh Thự</strong>
-              <span>Soi lịch sử chuyển động hành lang, hầm rượu, cổng chính và vị trí Quản gia Tần.</span>
+              <span>Xem tin nhắn WeChat, bấm nghe tin nhắn thoại, kiểm tra cuộc gọi nhỡ và lịch trình hai cha
+                con.</span>
             </button>
             <button type="button" class="cmd-item" data-cmd="nhiptim">
               <code>/nhiptim</code>
               <strong>Bản Đồ Nhịp Tim &amp; Áp Lực Danh Phận</strong>
-              <span>Theo dõi đường nhịp tim ECG, Chặng hiện tại, cơn ghen ngầm của Chiêu Hoài và độ cảnh giác của Minh Hạc.</span>
+              <span>Theo dõi đường nhịp tim ECG, Chặng hiện tại, cơn ghen ngầm của Chiêu Hoài và độ cảnh giác của Minh
+                Hạc.</span>
             </button>
             <button type="button" class="cmd-item" data-cmd="kyuc">
               <code>/kyuc</code>
@@ -1307,44 +1583,39 @@
                 <div class="sbar"><span>21:18 · Thượng Hải</span><span>5G · 84%</span></div>
                 <div class="demo-msg">
                   <b>Lục Chiêu Hoài</b>
-                  Cửa hầm rượu phía cánh tây đang mở. Nếu cô định xuống lấy nước thì tránh giờ Quản gia Tần đi kiểm tra ra.
+                  Cửa hầm rượu phía cánh tây đang mở. Nếu cô định xuống lấy nước thì tránh giờ Quản gia Tần đi kiểm tra
+                  ra.
                 </div>
                 <div class="demo-msg">
                   <b>Lục Minh Hạc</b>
-                  <span style="display:flex;align-items:center;"><span class="demo-bars"><i></i><i></i><i></i></span>Tin nhắn thoại · 0:06</span>
-                  <span style="display:block;margin-top:5px;font-style:italic;color:#DFC092;">“Họp xong rồi. Lên thư phòng với anh một lát nhé.”</span>
+                  <span style="display:flex;align-items:center;"><span class="demo-bars"><i></i><i></i><i></i></span>Tin
+                    nhắn thoại · 0:06</span>
+                  <span style="display:block;margin-top:5px;font-style:italic;color:#DFC092;">“Họp xong rồi. Lên thư
+                    phòng với anh một lát nhé.”</span>
                 </div>
                 <div class="demo-msg out">Em xuống phòng trà lấy áo khoác rồi lên ngay.</div>
-              </div>
-            </div>
-
-            <div class="preview-pane" id="prev-camera">
-              <div class="demo-cam">
-                <div style="display:flex;justify-content:space-between;border-bottom:1px solid #2F2722;padding-bottom:8px;margin-bottom:10px;">
-                  <span class="demo-rec"><i></i>REC · CẨM ĐÀN CÔNG QUÁN</span>
-                  <span>21:14</span>
-                </div>
-                <div style="display:grid;gap:8px;">
-                  <div style="border-left:2px solid #6E5849;padding-left:10px;"><span style="color:#E4C79B;">20:52</span> — Cảm biến cầu thang Tầng 3: Lục Chiêu Hoài đi xuống tầng hầm.</div>
-                  <div style="border-left:2px solid #6E5849;padding-left:10px;"><span style="color:#E4C79B;">21:05</span> — Hành lang Tầng 1: Quản gia Tần đã khóa cổng phụ và rút về phòng trực.</div>
-                  <div style="border-left:2px solid #6E5849;padding-left:10px;"><span style="color:#E4C79B;">21:12</span> — Thư phòng Tầng 2: Đèn bàn làm việc của Lục Minh Hạc vẫn sáng.</div>
-                </div>
               </div>
             </div>
 
             <div class="preview-pane" id="prev-nhiptim">
               <div class="demo-pulse">
                 <div style="display:flex;justify-content:space-between;align-items:center;font-size:11.5px;">
-                  <span style="color:#FCA5A5;font-weight:700;letter-spacing:.08em;text-transform:uppercase;">Áp Lực Danh Phận · Cẩm Đàn</span>
+                  <span style="color:#FCA5A5;font-weight:700;letter-spacing:.08em;text-transform:uppercase;">Áp Lực Danh
+                    Phận · Cẩm Đàn</span>
                   <span style="color:#E4C79B;font-family:var(--font-mono);">Chặng 1/5</span>
                 </div>
-                <svg class="demo-ecg" viewBox="0 0 300 34" aria-hidden="true"><path d="M0,18 L60,18 L74,18 L82,6 L92,30 L102,10 L110,18 L185,18 L196,8 L206,28 L215,12 L224,18 L300,18"/></svg>
+                <svg class="demo-ecg" viewBox="0 0 300 34" aria-hidden="true">
+                  <path
+                    d="M0,18 L60,18 L74,18 L82,6 L92,30 L102,10 L110,18 L185,18 L196,8 L206,28 L215,12 L224,18 L300,18" />
+                </svg>
                 <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;font-size:12px;">
-                  <div style="background:rgba(245,239,230,.05);border:1px solid rgba(228,199,155,.18);border-radius:8px;padding:10px;">
+                  <div
+                    style="background:rgba(245,239,230,.05);border:1px solid rgba(228,199,155,.18);border-radius:8px;padding:10px;">
                     <strong style="display:block;color:#E4C79B;margin-bottom:3px;">Lục Chiêu Hoài (26)</strong>
                     <span style="color:#D6CEC4;">Ghen ngầm tăng cao · Lớp vỏ lạnh nhạt bắt đầu nứt.</span>
                   </div>
-                  <div style="background:rgba(245,239,230,.05);border:1px solid rgba(228,199,155,.18);border-radius:8px;padding:10px;">
+                  <div
+                    style="background:rgba(245,239,230,.05);border:1px solid rgba(228,199,155,.18);border-radius:8px;padding:10px;">
                     <strong style="display:block;color:#E4C79B;margin-bottom:3px;">Lục Minh Hạc (56)</strong>
                     <span style="color:#D6CEC4;">Chủ động giữ chủ quyền · Chưa biết quá khứ 7 năm.</span>
                   </div>
@@ -1354,14 +1625,19 @@
 
             <div class="preview-pane" id="prev-kyuc">
               <div class="demo-mem">
-                <div style="display:flex;justify-content:space-between;font-family:var(--font-mono);font-size:10.5px;color:#7C2828;border-bottom:1px dashed #C3B29B;padding-bottom:6px;margin-bottom:8px;">
+                <div
+                  style="display:flex;justify-content:space-between;font-family:var(--font-mono);font-size:10.5px;color:#7C2828;border-bottom:1px dashed #C3B29B;padding-bottom:6px;margin-bottom:8px;">
                   <span>KÝ ỨC · 7 NĂM TRƯỚC</span>
                   <span>Thượng Hải · Tháng 6</span>
                 </div>
-                <div style="font-family:var(--font-serif);font-size:23px;font-weight:700;margin-bottom:6px;">Cơn Mưa Trước Cổng Trường Trung Học</div>
-                <p style="font-size:13px;color:#5D4C42;margin:0 0 10px;">Kích hoạt khi nghe tiếng bật lửa quen thuộc ngoài ban công tầng 3.</p>
-                <div style="padding:10px 12px;border-left:3px solid #7C2828;background:rgba(42,32,27,.05);font-style:italic;font-size:13.2px;border-radius:6px;">
-                  “Đừng đợi anh nữa. London là con đường anh phải đi một mình — còn em, đừng để chuyện của chúng ta làm chậm bước ai cả.”
+                <div style="font-family:var(--font-serif);font-size:23px;font-weight:700;margin-bottom:6px;">Cơn Mưa
+                  Trước Cổng Trường Trung Học</div>
+                <p style="font-size:13px;color:#5D4C42;margin:0 0 10px;">Kích hoạt khi nghe tiếng bật lửa quen thuộc
+                  ngoài ban công tầng 3.</p>
+                <div
+                  style="padding:10px 12px;border-left:3px solid #7C2828;background:rgba(42,32,27,.05);font-style:italic;font-size:13.2px;border-radius:6px;">
+                  “Đừng đợi anh nữa. London là con đường anh phải đi một mình — còn em, đừng để chuyện của chúng ta làm
+                  chậm bước ai cả.”
                 </div>
               </div>
             </div>
@@ -1380,12 +1656,16 @@
             <tbody>
               <tr>
                 <td><strong>Thân Mật (18+)</strong></td>
-                <td><code>/nsfw đậm</code> · <code>/nsfw vừa</code> · <code>/nsfw nhẹ</code> · <code>/nsfw tắt</code></td>
-                <td>Mặc định bật <strong>đậm</strong> (đồng thuận 18+, căng thẳng trực diện). Gõ <code>/nsfw tắt</code> để dừng ngay lập tức.</td>
+                <td><code>/nsfw đậm</code> · <code>/nsfw vừa</code> · <code>/nsfw nhẹ</code> · <code>/nsfw tắt</code>
+                </td>
+                <td>Mặc định bật <strong>đậm</strong> (đồng thuận 18+, căng thẳng trực diện). Gõ <code>/nsfw tắt</code>
+                  để dừng ngay lập tức.</td>
               </tr>
               <tr>
                 <td><strong>Sắc Thái Cảnh</strong></td>
-                <td><code>/mood căng-thẳng</code> · <code>/mood ghen-ngầm</code> · <code>/mood chủ-quyền</code> · <code>/mood bí-mật</code> · <code>/mood vỡ-ranh-giới</code></td>
+                <td><code>/mood căng-thẳng</code> · <code>/mood ghen-ngầm</code> · <code>/mood chủ-quyền</code> ·
+                  <code>/mood bí-mật</code> · <code>/mood vỡ-ranh-giới</code>
+                </td>
                 <td>Điều chỉnh bầu không khí và hướng đẩy xung đột của lượt tiếp theo.</td>
               </tr>
               <tr>
@@ -1395,8 +1675,11 @@
               </tr>
               <tr>
                 <td><strong>Nhịp Truyện &amp; OOC</strong></td>
-                <td><code>/tua [thời gian/nơi]</code> · <code>/recap</code> · <code>(OOC: ghi chú)</code></td>
-                <td>Chuyển cảnh nhanh, xem tóm tắt tình hình hiện tại hoặc trao đổi riêng ngoài truyện.</td>
+                <td><code>/tua [thời gian/nơi]</code> · <code>/noi</code> · <code>/recap</code> ·
+                  <code>(OOC: ghi chú)</code>
+                </td>
+                <td>Chuyển cảnh nhanh, nối tiếp nếu lượt bị ngắt, xem tóm tắt tình hình hoặc trao đổi riêng ngoài
+                  truyện.</td>
               </tr>
             </tbody>
           </table>
@@ -1413,7 +1696,8 @@
             <h2>Giữ Trọn Ký Ức Khi Sang Phòng Mới</h2>
           </div>
           <p class="section-desc">
-            Khi cuộc chơi đã dài và muốn sang phòng chat mới cho mượt mà, dùng lần lượt 2 mẫu lệnh bên dưới — toàn bộ bí mật, dấu vết và trạng thái hai cha con sẽ được giữ nguyên.
+            Khi cuộc chơi đã dài và muốn sang phòng chat mới cho mượt mà, dùng lần lượt 2 mẫu lệnh bên dưới — toàn bộ bí
+            mật, dấu vết và trạng thái hai cha con sẽ được giữ nguyên.
           </p>
         </div>
 
@@ -1435,7 +1719,8 @@
 
   <footer>
     <div class="container">
-      <strong>Cẩm Đàn Công Quán (锦檀公馆)</strong> — Tài liệu dành cho người chơi · Gộp gọn một tệp duy nhất cho GitHub Pages.
+      <strong>Cẩm Đàn Công Quán (锦檀公馆)</strong> — Tài liệu dành cho người chơi · Gộp gọn một tệp duy nhất cho GitHub
+      Pages.
     </div>
   </footer>
 
@@ -1446,7 +1731,7 @@
       const PRESETS = [
         {
           name: "Tô Vãn Đường",
-          age: "",
+          age: "26",
           pronounSon: "tôi - anh",
           pronounFather: "em - anh",
           marriage: "Ký thỏa thuận liên hôn kéo dài 3 năm với Lục Minh Hạc để cứu chuỗi phòng tranh nghệ thuật lâu đời của gia đình khỏi nguy cơ bị thâu tóm.",
@@ -1457,7 +1742,7 @@
         },
         {
           name: "Thẩm Thanh Hòa",
-          age: "",
+          age: "26",
           pronounSon: "em - anh",
           pronounFather: "em - Minh Hạc",
           marriage: "Bước vào cuộc liên hôn theo sắp đặt của hai nhà sau biến cố tài chính của cha ruột; đổi lại Lục Minh Hạc bảo trợ toàn bộ quỹ hòa nhạc thính phòng cho cô tại Thượng Hải.",
@@ -1468,7 +1753,7 @@
         },
         {
           name: "Cố Niệm Sơ",
-          age: "",
+          age: "26",
           pronounSon: "tôi - cậu chủ / tôi - anh",
           pronounFather: "em - anh",
           marriage: "Liên hôn lợi ích giữa hai tập đoàn bất động sản; bản thân cô chấp nhận ký tên vì muốn có vị thế độc lập và rời khỏi sự kiểm soát của gia đình ruột.",
@@ -1486,9 +1771,9 @@
         start_only: "Bắt đầu"
       };
 
-      const CS_PART_1 = `(OOC: Dừng mạch truyện ngay tại khoảnh khắc này. Hãy tổng kết toàn bộ diễn biến từ đầu đến giờ thành HỒ SƠ CHUYỂN SINH gồm đúng 8 mục dưới đây bằng văn bản tiếng Việt thuần, rõ ràng, không dùng mã HTML/XML. Nếu chi tiết nào chưa rõ, ghi [Chưa rõ - cần người chơi bổ sung]. Không tự gán tuổi cụ thể cho nhân vật của tôi nếu tôi chưa khai báo.)
+      const CS_PART_1 = `(OOC: Dừng mạch truyện ngay tại khoảnh khắc này. Hãy tổng kết toàn bộ diễn biến từ đầu đến giờ thành HỒ SƠ CHUYỂN SINH gồm đúng 8 mục dưới đây bằng văn bản tiếng Việt thuần, rõ ràng, không dùng mã HTML/XML. Nếu chi tiết nào chưa rõ, ghi [Chưa rõ - cần người chơi bổ sung]. Giữ cố định tuổi nhân vật của tôi là 26 tuổi, bằng tuổi Lục Chiêu Hoài.)
 
-1. HỒ SƠ NHÂN VẬT CỦA NGƯỜI CHƠI: Tên, độ tuổi (giữ nguyên để mở nếu chưa khai báo), cách xưng hô với Lục Chiêu Hoài và Lục Minh Hạc, ngoại hình, mùi hương, bối cảnh thỏa thuận liên hôn, tính cách và bí mật riêng chưa để lộ.
+1. HỒ SƠ NHÂN VẬT CỦA NGƯỜI CHƠI: Tên, độ tuổi (26 tuổi), cách xưng hô với Lục Chiêu Hoài và Lục Minh Hạc, ngoại hình, mùi hương, bối cảnh thỏa thuận liên hôn, tính cách và bí mật riêng chưa để lộ.
 2. THỜI GIAN, ĐỊA ĐIỂM & BỐI CẢNH HIỆN TẠI: Ngày giờ, thời tiết Thượng Hải, vị trí hiện tại của người chơi, Lục Chiêu Hoài, Lục Minh Hạc và Quản gia Tần / người làm.
 3. TIẾN TRÌNH & CHẶNG RẠN NỨT DANH PHẬN: Đang ở Chặng mấy (1–5), cán cân tình cảm giữa hai cha con, và các mốc sự kiện lớn đã xảy ra.
 4. TRẠNG THÁI TÂM LÝ LỤC CHIÊU HOÀI (26): Mức độ rạn lớp vỏ lạnh nhạt, cơn ghen hiện tại, những điều anh đã nói/làm sau cánh cửa kín và vết thương 7 năm đã chạm tới.
@@ -1497,7 +1782,7 @@
 7. CHẾ ĐỘ & CÀI ĐẶT ĐANG DÙNG: Mức độ thân mật (/nsfw), sắc thái (/mood), độ dài (/length), góc nhìn (/pov).
 8. KHUNG HÌNH ĐÓNG BĂNG (FROZEN FRAME): Mô tả sát khoảnh khắc cuối cùng ngay trước khi dừng để phòng chat mới nối tiếp liền mạch.`;
 
-      const CS_PART_2 = `(OOC: Đây là HỒ SƠ CHUYỂN SINH từ phòng chat trước của câu chuyện Cẩm Đàn Công Quán. Hãy coi toàn bộ 8 mục bên dưới là sự thật cố định tuyệt đối — giữ nguyên tuổi để mở của nhân vật nếu chưa khai báo, giữ chính xác ranh giới điều Lục Minh Hạc biết/chưa biết về quá khứ 7 năm, giữ nguyên dấu vết và chế độ đang bật. Nối mạch gọn 2–3 câu ngay tại Khung Hình Đóng Băng rồi tiếp tục câu chuyện tự nhiên, không lặp lại hành động của tôi và không tự viết hành động thay tôi.)
+      const CS_PART_2 = `(OOC: Đây là HỒ SƠ CHUYỂN SINH từ phòng chat trước của câu chuyện Cẩm Đàn Công Quán. Hãy coi toàn bộ 8 mục bên dưới là sự thật cố định tuyệt đối — giữ nguyên tuổi nhân vật là 26 tuổi (bằng tuổi Lục Chiêu Hoài), giữ chính xác ranh giới điều Lục Minh Hạc biết/chưa biết về quá khứ 7 năm, giữ nguyên dấu vết và chế độ đang bật. Nối mạch gọn 2–3 câu ngay tại Khung Hình Đóng Băng rồi tiếp tục câu chuyện tự nhiên, không lặp lại hành động của tôi và không tự viết hành động thay tôi.)
 
 === DÁN TOÀN BỘ HỒ SƠ CHUYỂN SINH 8 MỤC TỪ PHẦN 1 VÀO ĐÂY ===
 
@@ -1539,7 +1824,7 @@ Bắt đầu nối tiếp ngay tại Khung Hình Đóng Băng.`;
 
       function buildXml() {
         const name = escAttr(fields.name.value) || "Tên_Nhân_Vật";
-        const age = escAttr(fields.age.value) || "để mở (trưởng thành)";
+        const age = escAttr(fields.age.value) || "26";
         const pSon = escAttr(fields.pronounSon.value) || "tôi - anh";
         const pFather = escAttr(fields.pronounFather.value) || "em - anh";
         const marriage = escAttr(fields.marriage.value) || "Thỏa thuận liên hôn gia tộc giữa hai nhà.";
@@ -1637,4 +1922,5 @@ Bắt đầu nối tiếp ngay tại Khung Hình Đóng Băng.`;
     })();
   </script>
 </body>
+
 </html>
